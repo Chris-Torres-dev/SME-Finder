@@ -1,40 +1,47 @@
 # SME Finder
 
-SME Finder helps organizations organize, search, compare, and maintain professional and expert profiles.
+**Find people by skill, check their experience, and export a roster to Excel.**
 
-## What SME Finder Does
+SME Finder is a Windows app that opens in your browser. You can import résumés and search them locally without an online account or an AI key.
 
-SME Finder provides workspace-specific organization for professional and expert profiles. It can:
+**Desktop preview** · 0.1.0-rc6 &nbsp; · &nbsp; **Development paused** · No updates are currently scheduled.
 
-- Import profile information from PDFs and other supported documents.
-- Import structured directory and spreadsheet data.
-- Search stored profiles with Standard Search.
-- Use AI Scout for assisted discovery and comparison.
-- Compare profiles using supported search and discovery workflows.
-- Enhance existing profiles when additional supported information is available.
-- Export profile and search data.
+## Finding a Python Developer Who Uses Docker
 
-## Download
+Three fictional résumés went into this workspace. Searching for **Docker** returned two people. Only Jordan Vale also listed **Python**.
 
-Windows builds are distributed through GitHub Releases.
+![A Docker search in SME Finder returns Casey Harper and Jordan Vale](docs/screenshots/search.png)
 
-## Installation
+| Candidate | Skills Listed | Match |
+| --- | --- | --- |
+| **Jordan Vale** | Python, SQL, Docker | Both skills |
+| Casey Harper | Rust, Docker | Docker only |
+| Avery Morgan | Python, Tableau | Python only |
 
-1. Download the SME Finder Windows installer from GitHub Releases.
-2. Run the installer.
-3. Launch SME Finder from the Windows Start Menu.
-4. Complete organization configuration and sign-in using the onboarding information provided by your organization or SME Finder support channel.
+## Desktop Walkthrough
 
-## Updates
+### 1. Import Résumés
 
-For v0.1 releases, install an update by downloading and running the newer installer. Supported installer upgrades preserve the current Windows user's SME Finder configuration. Automatic updates are not yet available.
+Create a local workspace, then open **Import / Export**. Select the documents together and choose **Analyze and add candidates**. The import summary shows which records were added, merged, or flagged for review.
 
-## Source Code
+![Three sample résumés selected for local processing with Gemini off](docs/screenshots/import.png)
 
-The SME Finder application source code is proprietary and is not distributed through this repository. This repository contains product documentation and compiled release artifacts.
+### 2. Review the Shortlist
 
-SME Finder is proprietary software. Use and distribution are subject to the applicable agreement provided with authorized access.
+In **People Database**, enter a skill and select **Apply search**. Open **Candidate detail** to compare experience, education, and skills with the original résumé. Scanned PDFs may need text recognition before import.
 
-## Security
+### 3. Export the Results
 
-Do not post passwords, API keys, private candidate information, or other sensitive data in public issues or discussions. Until a dedicated security-reporting address is available, report security concerns through the product or support channel provided with your authorized access.
+Use **Prepare visible CSV** for the rows on the current page. To compare everyone, open **Import / Export → Export** and choose **Generate Seven-section XLSX**, then **Download Seven-section XLSX**. The workbook includes all three profiles, even with a search filter active.
+
+![CSV and Excel options for exporting the entire workspace](docs/screenshots/export.png)
+
+## Availability
+
+This page shows **RC6**. Its installer is not published here. The [earlier Windows prereleases](https://github.com/Chris-Torres-dev/SME-Finder/releases) use a different setup process. The application source remains private.
+
+## Contact
+
+**Christopher Torres** · [LinkedIn](https://www.linkedin.com/in/christopher-torres-96bb2a318/) · [christopher.torres2132@gmail.com](mailto:christopher.torres2132@gmail.com)
+
+Please keep résumés, passwords, and API keys out of public issues. [Support](.github/SUPPORT.md) · [Report a Security Concern](.github/SECURITY.md)
