@@ -36,9 +36,18 @@ Use **Prepare visible CSV** for the rows on the current page. To compare everyon
 
 ![CSV and Excel options for exporting the entire workspace](docs/screenshots/export.png)
 
-## Availability
+## Download for Windows
 
-This page shows **RC6**. Its installer is not published here. The [earlier Windows prereleases](https://github.com/Chris-Torres-dev/SME-Finder/releases) use a different setup process. The application source remains private.
+The newest version you can download is **RC4**. The screenshots above show RC6, which is not published yet, so some screens will look different.
+
+1. Open the [RC4 release](https://github.com/Chris-Torres-dev/SME-Finder/releases/tag/v0.1.0-rc4) and download `SME-Finder-Setup-0.1.0-rc4.exe` (about 105 MB).
+2. [Check the file](docs/archive/rc4/VERIFY-DOWNLOAD.md) before you run it. The installer is not signed, so Windows may show a warning.
+3. Run the installer, then open **SME Finder** from the Start Menu. It opens in your browser and runs on your computer.
+4. To close it, choose **Quit SME Finder** in the app. Closing the browser tab may leave it running.
+
+RC4 is a test version. Try it with sample résumés first. See the [release notes](docs/archive/rc4/RELEASE-NOTES.md) for known limits.
+
+The application source is private.
 
 ## Contact
 
