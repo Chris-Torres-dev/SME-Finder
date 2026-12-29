@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "policy": {
+    "customer_visible_allowed": false,
+    "safe_internal_allowed": false
+  },
+  "entries": [
+    {
+      "identifier": "smi-finder",
+      "category": "private_repo",
+      "reason": "The private repository, remote, local checkout, and historic branch references are infrastructure and are not customer branding.",
+      "customer_visible": false,
+      "safe_to_rename_later": false
+    },
+    {
+      "identifier": "smi_* SQL/RPC and smi.* database session markers",
+      "category": "database_rpc",
+      "reason": "These names are deployed database contracts or tests and migration records that prove those contracts. Renaming requires a separately planned database migration.",
+      "customer_visible": false,
+      "safe_to_rename_later": false
+    },
+    {
+      "identifier": "SMI_*",
+      "category": "environment_compat",
+      "reason": "Prior releases and hosted infrastructure may still supply legacy environment variables. RC4 prefers corresponding SME_* names and retains these as fallback aliases.",
+      "customer_visible": false,
+      "safe_to_rename_later": true
+    },
+    {
+      "identifier": "smi_finder.sqlite3",
+      "category": "legacy_local_db",
+      "reason": "Existing local installations may contain this database. It remains a read/write fallback only when the new database does not exist and is never deleted or overwritten.",
+      "customer_visible": false,
+      "safe_to_rename_later": true
+    },
+    {
+      "identifier": "smi-finder-phase3-v1",
+      "category": "persisted_data_marker",
+      "reason": "This extractor-version value may already be persisted in customer databases and therefore remains stable for compatibility.",
+      "customer_visible": false,
+      "safe_to_rename_later": true
+    },
+    {
+      "identifier": "historic SMI release and staging records",
+      "category": "historical_release",
+      "reason": "Immutable validation evidence and negative regression fixtures retain historical terminology; Git history and prior RC artifacts are not rewritten.",
+      "customer_visible": false,
+      "safe_to_rename_later": false
+    },
+    {
+      "identifier": "deployed hosted application identifiers",
+      "category": "hosted_infrastructure",
+      "reason": "Existing Streamlit deployment identifiers and staging verification contracts remain unchanged because RC4 does not deploy or edit hosted configuration.",
+      "customer_visible": false,
+      "safe_to_rename_later": false
+    }
+  ]
+}

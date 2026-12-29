@@ -1,6 +1,6 @@
 # Support
 
-Use the product or support channel provided with your authorized access. When requesting support, include:
+Open an issue, or email christopher.torres2132@gmail.com. Include:
 
 - Your SME Finder version.
 - Your Windows version.

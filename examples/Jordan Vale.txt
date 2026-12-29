@@ -1,0 +1,6 @@
+Jordan Vale
+jordan.vale@example.test
+Skills
+Python, SQL, Docker
+Experience
+Software Engineer at Example Labs

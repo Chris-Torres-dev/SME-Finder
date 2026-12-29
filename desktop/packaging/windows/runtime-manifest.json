@@ -1,0 +1,82 @@
+{
+  "runtime_required": {
+    "entry_modules": [
+      "ai_service",
+      "app",
+      "auth",
+      "build_info",
+      "chat",
+      "cloud_db",
+      "db",
+      "desktop_config",
+      "desktop_quit",
+      "environment_compat",
+      "exporter",
+      "extractor",
+      "navigation",
+      "parser",
+      "query_planner",
+      "retrieval",
+      "roster_service",
+      "skill_taxonomy",
+      "supabase_client",
+      "versioning",
+      "web_research"
+    ],
+    "module_trees": [
+      "components",
+      "connectors",
+      "imports",
+      "models",
+      "pages",
+      "providers",
+      "repositories",
+      "security",
+      "services"
+    ],
+    "data": [
+      "VERSION",
+      "streamlit package data and metadata",
+      "dependency native libraries and certificates"
+    ]
+  },
+  "build_only": [
+    "packaging/windows",
+    "requirements.txt",
+    "requirements-build.txt"
+  ],
+  "tests_only": ["tests", "pytest.ini", "requirements-dev.txt"],
+  "private_development_only": [
+    ".github",
+    "docs",
+    "migrations",
+    "reports",
+    "scripts",
+    "supabase"
+  ],
+  "forbidden_from_release": [
+    ".git",
+    ".env",
+    ".streamlit/secrets.toml",
+    ".venv",
+    ".build-venv",
+    "__pycache__",
+    "data",
+    "exports",
+    "local-reports",
+    "tests",
+    "migrations",
+    "supabase",
+    "docs",
+    "scripts",
+    "reports",
+    "*.py",
+    "*.sql",
+    "*.csv",
+    "*.xls",
+    "*.xlsx",
+    "*.sqlite",
+    "*.db",
+    "*.log"
+  ]
+}
